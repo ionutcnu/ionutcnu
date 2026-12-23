@@ -99,7 +99,7 @@
 <h3>Recent Activity</h3>
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#18](https://github.com/ionutcnu/Portfolio/pull/18) in [ionutcnu/Portfolio](https://github.com/ionutcnu/Portfolio)
+1. 🚀 Published release [dsh-completion-alerts 0.2.0](https://github.com/ionutcnu/deepseek-plugins/releases/tag/dsh-completion-alerts%400.2.0) in [ionutcnu/deepseek-plugins](https://github.com/ionutcnu/deepseek-plugins)
 2. 💪 Opened PR [#18](https://github.com/ionutcnu/Portfolio/pull/18) in [ionutcnu/Portfolio](https://github.com/ionutcnu/Portfolio)
 3. 🗣 Commented on [#17](https://github.com/ionutcnu/Portfolio/pull/17#issuecomment-6471840797) in [ionutcnu/Portfolio](https://github.com/ionutcnu/Portfolio)
 4. 🗣 Commented on [#17](https://github.com/ionutcnu/Portfolio/pull/17#issuecomment-6469860720) in [ionutcnu/Portfolio](https://github.com/ionutcnu/Portfolio)
